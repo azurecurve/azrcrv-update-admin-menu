@@ -119,7 +119,7 @@ function save_options() {
 		$options['updated-menu'] = $updated_menu;
 
 		// save selected order of admin menu.
-		$removed_menu = $_POST['removed_menu'];
+		$removed_menu = isset( $_POST['removed_menu'] ) ? $_POST['removed_menu'] : array();
 		$updated_menu = array();
 		foreach ( $removed_menu as $key => $value ) {
 			$updated_menu[ sanitize_text_field( $key ) ] = 1;

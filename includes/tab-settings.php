@@ -115,7 +115,7 @@ foreach ( $menu as $key => $menu_item ) {
 	$ordered_menu[ $menu_item[2] ] = array(
 		'name'   => ( isset( $options['names'][ $menu_item[2] ] ) ? $options['names'][ $menu_item[2] ] : $menu_item[0] ),
 		'order'  => ( isset( $options['updated-menu'][ $menu_item[2] ] ) ? $options['updated-menu'][ $menu_item[2] ] : $new_menu_order ),
-		'remove' => ( isset( $options['removed-menu'][ $menu_item[2] ] ) ? $options['removed-menu'][ $menu_item[2] ] : $new_menu_order ),
+		'remove' => ( isset( $options['removed-menu'][ $menu_item[2] ] ) ? $options['removed-menu'][ $menu_item[2] ] : 0 ),
 	);
 }
 				$col = array_column( $ordered_menu, 'order' );
