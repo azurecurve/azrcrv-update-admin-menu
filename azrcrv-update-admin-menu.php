@@ -3,9 +3,9 @@
  * ------------------------------------------------------------------------------
  * Plugin Name: 	Update Admin Menu
  * Description: 	Reorganise the ClassicPress admin menu by reordering or removing entries.
- * Version: 		2.0.6
+ * Version: 		2.0.7
  * Requires CP:		1.0
- * Requires PHP:	7.4
+ * Requires PHP:	8.2
  * Author:			azurecurve
  * Author URI:		https://development.azurecurve.co.uk/classicpress-plugins/
  * Plugin URI:		https://development.azurecurve.co.uk/classicpress-plugins/update-admin-menu/
