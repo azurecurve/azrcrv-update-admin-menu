@@ -26,6 +26,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 2.0.8](https://github.com/azurecurve/azrcrv-update-admin-menu/releases/tag/v2.0.8)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.7](https://github.com/azurecurve/azrcrv-update-admin-menu/releases/tag/v2.0.7)
 
 * Update readme.md and remove readme.txt (not required for ClassicPress).
